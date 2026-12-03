@@ -1,0 +1,937 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>鸟大大日韩电影_日韩电影推荐_日韩电影片单</title>
+<meta name="description" content="鸟大大日韩电影聚焦日韩电影与剧集，提供按类型、导演、演员整理的片单与深度解析，包含新片动态、社区评论、FAQ 与观看顺序建议，适合想系统选片的影迷查阅。">
+<meta name="keywords" content="日韩电影推荐,韩国电影片单,日本电影解析,日韩新片动态,日韩电影社区">
+<style>
+  :root{
+    --ink:#1a1c22;
+    --ink-soft:#434853;
+    --muted:#6b7280;
+    --line:#e4e6ea;
+    --bg:#f7f8fa;
+    --panel:#ffffff;
+    --brand:#152238;
+    --brand-2:#2d4b73;
+    --accent:#e05b3a;
+    --accent-soft:#fdeee9;
+    --gold:#c9a227;
+    --radius:14px;
+    --radius-sm:9px;
+    --shadow:0 1px 2px rgba(20,30,50,.05),0 8px 24px rgba(20,30,50,.06);
+    --shadow-sm:0 1px 2px rgba(20,30,50,.06);
+    --header-h:146px;
+    --maxw:1320px;
+    --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;font-family:var(--font);color:var(--ink);background:var(--bg);
+    font-size:15.5px;line-height:1.75;-webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:700;letter-spacing:.01em}
+  p{margin:0 0 1em}
+  ul,ol{margin:0 0 1em;padding-left:1.2em}
+  li{margin:.28em 0}
+  button{font-family:inherit}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+
+  /* ===== 吸顶组合 ===== */
+  .topstack{position:sticky;top:0;z-index:60}
+  .announce{
+    background:var(--brand);color:#e8edf6;font-size:13px;
+    letter-spacing:.02em;
+  }
+  .announce .inner{
+    max-width:var(--maxw);margin:0 auto;padding:7px 22px;
+    display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;
+  }
+  .announce b{color:#ffd9a0;font-weight:600}
+  .announce .dot{width:5px;height:5px;border-radius:50%;background:var(--accent);display:inline-block;margin-right:7px;vertical-align:middle}
+  .announce a{border-bottom:1px solid rgba(255,217,160,.5);padding-bottom:1px}
+  .announce a:hover{color:#ffd9a0}
+
+  header.site{
+    background:rgba(255,255,255,.94);backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow-sm);
+  }
+  .head-inner{
+    max-width:var(--maxw);margin:0 auto;padding:12px 22px;
+    display:flex;align-items:center;gap:22px;flex-wrap:wrap;
+  }
+  .brand{display:flex;align-items:center;gap:11px;flex-shrink:0}
+  .brand svg{display:block}
+  .brand-txt strong{display:block;font-size:19px;letter-spacing:.02em;color:var(--brand)}
+  .brand-txt span{display:block;font-size:11px;color:var(--muted);letter-spacing:.16em;text-transform:uppercase}
+  nav.main{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+  nav.main a{
+    font-size:14px;color:var(--ink-soft);padding:6px 11px;border-radius:999px;
+    white-space:nowrap;transition:.15s;
+  }
+  nav.main a:hover{background:#eef1f6;color:var(--brand)}
+  .head-actions{display:flex;gap:8px;align-items:center}
+  .btn{
+    display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);
+    background:#fff;color:var(--ink);padding:7px 15px;border-radius:999px;font-size:13.5px;
+    cursor:pointer;transition:.15s;font-weight:500;
+  }
+  .btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+  .btn.primary{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .btn.primary:hover{background:var(--brand-2);border-color:var(--brand-2);color:#fff}
+
+  /* ===== 布局 ===== */
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+  .layout{
+    display:grid;grid-template-columns:172px minmax(0,1fr) 244px;
+    gap:26px;align-items:start;padding:26px 0 10px;
+  }
+  section[id]{scroll-margin-top:calc(var(--header-h) + 14px)}
+
+  /* 左频道 */
+  aside.channels{
+    position:sticky;top:calc(var(--header-h) + 14px);
+    background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+    padding:14px 12px;box-shadow:var(--shadow-sm);
+  }
+  aside.channels h2{font-size:12px;letter-spacing:.18em;color:var(--muted);font-weight:600;margin:2px 0 10px 6px}
+  aside.channels a{
+    display:flex;align-items:center;justify-content:space-between;gap:6px;
+    padding:7px 9px;border-radius:8px;font-size:14px;color:var(--ink-soft);transition:.15s;
+  }
+  aside.channels a span.n{font-size:11px;color:var(--muted);background:#f1f3f7;border-radius:999px;padding:1px 7px}
+  aside.channels a:hover{background:#f2f5fa;color:var(--brand)}
+  aside.channels a:hover span.n{background:#e2e8f2;color:var(--brand-2)}
+
+  /* 右辅助栏 */
+  aside.side{position:sticky;top:calc(var(--header-h) + 14px);display:flex;flex-direction:column;gap:16px}
+  .side-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:15px 15px 13px;box-shadow:var(--shadow-sm)}
+  .side-card h3{font-size:14px;margin-bottom:10px;color:var(--brand);display:flex;align-items:center;gap:7px}
+  .side-card h3::before{content:"";width:3px;height:14px;background:var(--accent);border-radius:2px}
+  .rank{list-style:none;padding:0;margin:0;counter-reset:r}
+  .rank li{counter-increment:r;display:flex;gap:9px;align-items:flex-start;padding:6px 0;border-bottom:1px dashed #eceef2;font-size:13.5px}
+  .rank li:last-child{border-bottom:0}
+  .rank li::before{
+    content:counter(r);flex-shrink:0;width:19px;height:19px;border-radius:6px;
+    background:#eef1f6;color:var(--brand-2);font-size:11.5px;font-weight:700;
+    display:flex;align-items:center;justify-content:center;margin-top:2px;
+  }
+  .rank li:nth-child(1)::before{background:var(--accent);color:#fff}
+  .rank li:nth-child(2)::before{background:#f0a03c;color:#fff}
+  .rank li:nth-child(3)::before{background:var(--gold);color:#fff}
+  .rank a:hover{color:var(--accent)}
+  .rank .meta{display:block;font-size:11.5px;color:var(--muted);font-weight:400}
+
+  .searchbox{display:flex;gap:6px;margin-bottom:8px}
+  .searchbox input{
+    flex:1;min-width:0;border:1px solid var(--line);border-radius:9px;padding:7px 10px;font-size:13.5px;
+    font-family:inherit;background:#fbfcfe;
+  }
+  .searchbox input:focus{outline:none;border-color:var(--brand-2);background:#fff}
+  .searchbox button{border:0;background:var(--brand);color:#fff;border-radius:9px;padding:7px 12px;font-size:13px;cursor:pointer}
+  .searchbox button:hover{background:var(--brand-2)}
+  .search-hint{font-size:12px;color:var(--muted);min-height:18px}
+  .search-hint.hit{color:var(--brand-2)}
+
+  /* ===== 首屏 ===== */
+  .hero{
+    position:relative;overflow:hidden;border-radius:18px;color:#eef2f9;
+    background:
+      radial-gradient(1100px 420px at 82% -12%,rgba(224,91,58,.34),transparent 62%),
+      radial-gradient(700px 360px at 8% 108%,rgba(45,75,115,.75),transparent 60%),
+      linear-gradient(135deg,#101b2c 0%,#1a2c45 52%,#20364f 100%);
+    padding:38px 34px 34px;box-shadow:var(--shadow);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 1px,transparent 1px 78px);
+    mask-image:linear-gradient(180deg,#000,transparent 78%);
+  }
+  .hero .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:.16em;
+    color:#ffd9a0;border:1px solid rgba(255,217,160,.34);border-radius:999px;padding:4px 13px;margin-bottom:16px;
+  }
+  .hero h1{
+    font-size:clamp(28px,4vw,44px);letter-spacing:.02em;margin-bottom:12px;
+    background:linear-gradient(92deg,#fff 20%,#ffd9a0 96%);-webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero .lede{max-width:640px;color:#c8d3e3;font-size:15.5px;margin-bottom:20px;position:relative;z-index:1}
+  .hero-actions{display:flex;gap:11px;flex-wrap:wrap;position:relative;z-index:1}
+  .hero-actions .btn{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.24);color:#eef2f9}
+  .hero-actions .btn:hover{background:rgba(255,255,255,.18);border-color:#fff;color:#fff}
+  .hero-actions .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+  .hero-actions .btn.primary:hover{background:#c94a2b;border-color:#c94a2b}
+  .hero-stats{display:flex;gap:26px;flex-wrap:wrap;margin-top:26px;position:relative;z-index:1}
+  .hero-stats div strong{display:block;font-size:21px;color:#fff;letter-spacing:.02em}
+  .hero-stats div span{font-size:12px;color:#93a4bd;letter-spacing:.06em}
+  .filmstrip{
+    position:absolute;right:-40px;top:0;bottom:0;width:320px;opacity:.5;pointer-events:none;
+    background-image:repeating-linear-gradient(180deg,transparent 0 26px,rgba(255,255,255,.055) 26px 28px);
+  }
+
+  /* ===== 通用板块 ===== */
+  .block{margin:0 0 30px}
+  .block-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:14px;flex-wrap:wrap}
+  .block-head h2{font-size:21px;letter-spacing:.01em}
+  .block-head h2 small{font-size:12px;letter-spacing:.14em;color:var(--muted);font-weight:600;margin-left:9px;text-transform:uppercase}
+  .block-head p{font-size:13.5px;color:var(--muted);margin:0}
+  .block-head a.more{font-size:13px;color:var(--brand-2);border-bottom:1px solid #c6d2e4;white-space:nowrap}
+  .block-head a.more:hover{color:var(--accent);border-color:var(--accent)}
+
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow-sm)}
+
+  /* 概览 */
+  .overview p{color:var(--ink-soft);font-size:15px}
+  .overview p:last-child{margin-bottom:0}
+  .overview .kbd{background:var(--accent-soft);color:#b04226;border-radius:5px;padding:1px 6px;font-size:13.5px;font-weight:600}
+
+  /* 卡片网格 */
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:16px}
+  .card{
+    background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;box-shadow:var(--shadow-sm);transition:.18s;
+  }
+  .card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#d3dae6}
+  .card .cover{position:relative;aspect-ratio:4/3;background:#e9edf3;overflow:hidden}
+  .card .cover img{width:100%;height:100%;object-fit:cover}
+  .card .cover .badge{
+    position:absolute;left:9px;top:9px;background:rgba(21,34,56,.86);color:#fff;
+    font-size:11.5px;padding:2px 9px;border-radius:999px;letter-spacing:.04em;backdrop-filter:blur(4px);
+  }
+  .card .body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:7px;flex:1}
+  .card h3{font-size:15.5px;line-height:1.45}
+  .card h3 a:hover{color:var(--accent)}
+  .card .desc{font-size:13px;color:var(--ink-soft);line-height:1.65;flex:1}
+  .tags{display:flex;gap:5px;flex-wrap:wrap}
+  .tag{font-size:11.5px;color:var(--brand-2);background:#eef2f8;border-radius:5px;padding:1px 7px;white-space:nowrap}
+  .tag.hot{background:var(--accent-soft);color:#b04226}
+  .card .foot{display:flex;align-items:center;justify-content:space-between;font-size:12px;color:var(--muted);border-top:1px dashed #eceef2;padding-top:9px}
+  .score{color:var(--gold);font-weight:700;font-size:13.5px}
+  .score span{color:var(--muted);font-weight:400;font-size:11.5px;margin-left:2px}
+
+  /* 动态时间线 */
+  .feed{list-style:none;padding:0;margin:0;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm)}
+  .feed li{display:grid;grid-template-columns:74px 1fr;gap:14px;padding:12px 18px;border-bottom:1px solid #f0f2f5;align-items:baseline}
+  .feed li:last-child{border-bottom:0}
+  .feed li:hover{background:#fafbfd}
+  .feed time{font-size:12px;color:var(--muted);letter-spacing:.03em;font-variant-numeric:tabular-nums}
+  .feed .ft b{color:var(--brand);font-weight:600}
+  .feed .ft span{color:var(--ink-soft);font-size:13.5px;display:block;margin-top:1px}
+  .feed .ft .tag{margin-left:6px}
+
+  /* 分类入口 */
+  .cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:11px}
+  .cat{
+    display:flex;flex-direction:column;gap:3px;background:var(--panel);border:1px solid var(--line);
+    border-radius:var(--radius-sm);padding:13px 14px;transition:.16s;box-shadow:var(--shadow-sm);
+  }
+  .cat:hover{border-color:var(--brand-2);transform:translateY(-2px)}
+  .cat b{font-size:15px;color:var(--brand)}
+  .cat span{font-size:12px;color:var(--muted)}
+
+  /* 深度解析 */
+  .deep .lead{font-size:15.5px;color:var(--ink-soft)}
+  .deep h3{font-size:17px;margin:22px 0 8px;color:var(--brand);display:flex;align-items:center;gap:8px}
+  .deep h3::before{content:"";width:6px;height:6px;background:var(--accent);border-radius:50%;display:inline-block}
+  .deep h3:first-of-type{margin-top:8px}
+  .deep p{color:var(--ink-soft);font-size:15px}
+  .deep ul{color:var(--ink-soft);font-size:14.5px}
+  .deep ul li b{color:var(--ink)}
+  .compare{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0 6px}
+  .compare > div{background:#fbfcfe;border:1px solid var(--line);border-radius:var(--radius-sm);padding:14px 15px}
+  .compare h4{font-size:14.5px;color:var(--brand-2);margin-bottom:6px}
+  .compare p{font-size:13.5px;margin:0;color:var(--ink-soft)}
+
+  /* 指南步骤 */
+  .steps{list-style:none;padding:0;margin:0;counter-reset:s;display:grid;gap:12px}
+  .steps li{
+    counter-increment:s;display:grid;grid-template-columns:34px 1fr;gap:13px;align-items:start;
+    background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);padding:13px 16px;box-shadow:var(--shadow-sm);
+  }
+  .steps li::before{
+    content:counter(s);width:28px;height:28px;border-radius:9px;background:var(--brand);color:#fff;
+    font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;
+  }
+  .steps b{display:block;font-size:15px;color:var(--brand);margin-bottom:2px}
+  .steps span{font-size:13.5px;color:var(--ink-soft)}
+
+  /* FAQ */
+  details.faq{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);margin-bottom:9px;box-shadow:var(--shadow-sm)}
+  details.faq summary{
+    cursor:pointer;list-style:none;padding:13px 16px;font-size:14.5px;font-weight:600;color:var(--brand);
+    display:flex;justify-content:space-between;gap:12px;align-items:center;
+  }
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{content:"+";font-size:19px;color:var(--accent);font-weight:400;line-height:1}
+  details.faq[open] summary::after{content:"−"}
+  details.faq summary:hover{color:var(--accent)}
+  details.faq .ans{padding:0 16px 15px;font-size:14px;color:var(--ink-soft);line-height:1.75}
+
+  /* 评论 */
+  .comments{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:13px}
+  .cmt{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);padding:13px 15px;box-shadow:var(--shadow-sm)}
+  .cmt .who{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+  .cmt .av{
+    width:26px;height:26px;border-radius:50%;flex-shrink:0;color:#fff;font-size:12px;font-weight:700;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .cmt .who b{font-size:13px;color:var(--brand)}
+  .cmt .who em{font-size:11px;color:var(--muted);font-style:normal;margin-left:auto}
+  .cmt p{font-size:13.5px;color:var(--ink-soft);margin:0;line-height:1.7}
+
+  /* 资讯 */
+  .news{display:grid;gap:13px}
+  .news-item{
+    display:grid;grid-template-columns:132px 1fr;gap:15px;background:var(--panel);
+    border:1px solid var(--line);border-radius:var(--radius-sm);overflow:hidden;box-shadow:var(--shadow-sm);transition:.16s;
+  }
+  .news-item:hover{border-color:#d3dae6;transform:translateX(2px)}
+  .news-item img{width:132px;height:100%;object-fit:cover;min-height:96px}
+  .news-item .txt{padding:12px 15px 12px 0}
+  .news-item h3{font-size:15px;margin-bottom:5px}
+  .news-item h3 a:hover{color:var(--accent)}
+  .news-item p{font-size:13px;color:var(--ink-soft);margin:0 0 6px}
+  .news-item time{font-size:12px;color:var(--muted)}
+
+  /* 相关推荐 */
+  .reco{display:flex;flex-wrap:wrap;gap:9px;margin:0;padding:0;list-style:none}
+  .reco li a{
+    display:inline-flex;align-items:center;gap:6px;background:var(--panel);border:1px solid var(--line);
+    border-radius:999px;padding:7px 15px;font-size:13.5px;color:var(--ink-soft);transition:.15s;box-shadow:var(--shadow-sm);
+  }
+  .reco li a:hover{border-color:var(--brand-2);color:var(--brand-2);background:#f6f9fd}
+  .reco li a::before{content:"#";color:var(--accent);font-weight:700;font-size:12px}
+
+  /* 对照面板 */
+  .ladder{display:grid;gap:11px}
+  .ladder .row{
+    display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:center;
+    background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);padding:12px 16px;box-shadow:var(--shadow-sm);
+  }
+  .ladder .lvl{font-size:12px;letter-spacing:.08em;color:#fff;background:var(--brand-2);border-radius:6px;padding:3px 0;text-align:center;font-weight:600}
+  .ladder .row:nth-child(2) .lvl{background:#3f6a9b}
+  .ladder .row:nth-child(3) .lvl{background:#6a8fb8}
+  .ladder .row:nth-child(4) .lvl{background:#9ab2cb;color:#1a2c45}
+  .ladder b{font-size:14.5px;color:var(--brand);display:block}
+  .ladder span{font-size:13px;color:var(--ink-soft)}
+
+  /* 页尾 */
+  footer.site{background:var(--brand);color:#b9c6d8;margin-top:34px}
+  .foot-inner{max-width:var(--maxw);margin:0 auto;padding:38px 22px 24px}
+  .foot-top{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:26px}
+  .foot-brand .brand-txt strong{color:#fff}
+  .foot-brand p{font-size:13px;color:#93a4bd;margin:12px 0 0;max-width:280px;line-height:1.75}
+  .foot-col h4{font-size:13px;color:#fff;letter-spacing:.08em;margin-bottom:10px}
+  .foot-col a{display:block;font-size:13px;color:#a9b8cd;padding:3px 0}
+  .foot-col a:hover{color:#ffd9a0}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:28px;padding-top:16px;
+    display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12px;color:#8b9cb4;
+  }
+  .foot-bottom span{line-height:1.8}
+
+  @media (max-width:1100px){
+    .layout{grid-template-columns:minmax(0,1fr) 250px}
+    aside.channels{display:none}
+    .foot-top{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:900px){
+    .layout{grid-template-columns:minmax(0,1fr)}
+    aside.side{position:static;flex-direction:row;flex-wrap:wrap}
+    .side-card{flex:1 1 250px}
+    nav.main{order:3;width:100%;margin-left:0;justify-content:flex-start;border-top:1px solid var(--line);padding-top:8px}
+    .head-actions{margin-left:auto}
+  }
+  @media (max-width:740px){
+    body{font-size:15px}
+    .wrap{padding:0 14px}
+    .head-inner{padding:10px 14px;gap:10px}
+    .brand-txt span{display:none}
+    nav.main{overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px}
+    nav.main a{flex-shrink:0}
+    .hero{padding:26px 20px;border-radius:14px}
+    .hero-stats{gap:18px}
+    .filmstrip{display:none}
+    .compare{grid-template-columns:1fr}
+    .feed li{grid-template-columns:1fr;gap:2px}
+    .news-item{grid-template-columns:1fr}
+    .news-item img{width:100%;height:150px;min-height:0}
+    .news-item .txt{padding:12px 15px}
+    .side-card{flex:1 1 100%}
+    .foot-top{grid-template-columns:1fr 1fr;gap:20px}
+    .announce .inner{padding:7px 14px;font-size:12px}
+  }
+  @media (max-width:400px){
+    .cards{grid-template-columns:1fr}
+    .hero h1{font-size:26px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;scroll-behavior:auto!important}
+    .card:hover,.cat:hover,.news-item:hover{transform:none}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ============ 吸顶：公告条 + 页头 ============ -->
+<div class="topstack">
+  <div class="announce">
+    <div class="inner">
+      <span><span class="dot"></span><b>本周新增 12 部片单</b>：韩影《破墓》导演剪辑版上线、日影《怪物》加映场排期公布</span>
+      <a href="#updates">查看更新明细</a>
+    </div>
+  </div>
+
+  <header class="site">
+    <div class="head-inner">
+      <a class="brand" href="#top" aria-label="鸟大大日韩电影 首页">
+        <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true">
+          <rect x="1" y="1" width="38" height="38" rx="11" fill="#152238"/>
+          <circle cx="20" cy="16" r="5.2" fill="none" stroke="#ffd9a0" stroke-width="1.8"/>
+          <circle cx="20" cy="16" r="1.7" fill="#e05b3a"/>
+          <path d="M13 27.6c1.6-3.4 4-5.1 7-5.1s5.4 1.7 7 5.1" fill="none" stroke="#ffd9a0" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M9.5 33.5h21" stroke="#2d4b73" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-txt">
+          <strong>鸟大大日韩电影</strong>
+          <span>NIAO DADA CINEMA</span>
+        </span>
+      </a>
+
+      <nav class="main" aria-label="主题导航">
+        <a href="#overview">领域概览</a>
+        <a href="#picks">精选片单</a>
+        <a href="#updates">最新动态</a>
+        <a href="#categories">分类入口</a>
+        <a href="#deep">深度解析</a>
+        <a href="#guide">观看指南</a>
+        <a href="#faq">常见问题</a>
+        <a href="#comments">影迷评论</a>
+      </nav>
+
+      <div class="head-actions">
+        <a class="btn primary" href="#picks">进入片单库</a>
+      </div>
+    </div>
+  </header>
+</div>
+
+<div class="wrap" id="top">
+  <div class="layout">
+
+    <!-- ===== 左频道索引 ===== -->
+    <aside class="channels" aria-label="频道索引">
+      <h2>频道索引</h2>
+      <a href="#picks">悬疑犯罪 <span class="n">86</span></a>
+      <a href="#picks">纯爱治愈 <span class="n">64</span></a>
+      <a href="#picks">家庭剧情 <span class="n">73</span></a>
+      <a href="#picks">丧尸灾难 <span class="n">31</span></a>
+      <a href="#picks">动画剧场 <span class="n">52</span></a>
+      <a href="#picks">时代史诗 <span class="n">27</span></a>
+      <a href="#updates">新片定档 <span class="n">18</span></a>
+      <a href="#deep">导演专题 <span class="n">24</span></a>
+      <a href="#guide">观影顺序 <span class="n">15</span></a>
+      <a href="#ladder">口碑分层 <span class="n">4</span></a>
+      <a href="#news">产业资讯 <span class="n">36</span></a>
+      <a href="#reco">延伸方向 <span class="n">42</span></a>
+    </aside>
+
+    <!-- ===== 主内容 ===== -->
+    <main>
+
+      <!-- 首屏 -->
+      <section class="hero" aria-labelledby="h1-title">
+        <div class="filmstrip" aria-hidden="true"></div>
+        <span class="eyebrow">日韩电影 · 片单与解析</span>
+        <h1 id="h1-title">鸟大大日韩电影</h1>
+        <p class="lede">从韩国悬疑犯罪到日本家庭剧情，按导演、类型与口碑整理可查阅的片单、新片动态与观看顺序，帮助影迷在有限时间里挑到真正对味的那一部。</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#picks">浏览精选片单</a>
+          <a class="btn" href="#guide">按顺序入门</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,240</strong><span>在库条目</span></div>
+          <div><strong>86</strong><span>悬疑犯罪片单</span></div>
+          <div><strong>本周 12</strong><span>新增与更新</span></div>
+          <div><strong>3,600+</strong><span>影迷短评</span></div>
+        </div>
+      </section>
+
+      <!-- 1. 领域概览 -->
+      <section class="block overview" id="overview" aria-labelledby="ov-h">
+        <div class="block-head">
+          <h2 id="ov-h">日韩电影领域概览<small>What to watch</small></h2>
+        </div>
+        <div class="panel">
+          <p>日韩电影在近二十年间形成了两套明显不同的表达路径。韩国电影擅长把社会压力压进类型片框架里——悬疑犯罪、家庭伦理、灾难惊悚常常共用一个紧张叙事；日本电影则更倾向在日常节奏中处理亲密关系、生死观与地方生活，家庭剧情与动画剧场是两大支柱。对刚接触的观众来说，先分清这两条主线，再往下找具体条目，会比盲目按热度刷片有效率得多。</p>
+          <p>当下值得关注的方向包括：韩国犯罪片从“复仇爽感”转向对制度与代际的追问，如《破墓》《狩猎》一类的作品把民俗、历史与惊悚缝合在一起；日本方面，是枝裕和、滨口龙介一脉的家庭与都市情感片持续被讨论，动画剧场则稳定输出高完成度的原创长篇。此外，丧尸灾难、法庭辩护、时代史诗等亚类型在两国都有稳定的产量与观众群。</p>
+          <p>片单阅读时有个实用习惯：先确认条目属于<span class="kbd">类型驱动</span>还是<span class="kbd">作者驱动</span>。前者看完成度与节奏，后者看导演一贯的主题与镜头语言。鸟大大日韩电影的条目页会在标签里标注这两类信息，方便你判断这次投入两小时值不值。</p>
+        </div>
+      </section>
+
+      <!-- 2. 精选片单 -->
+      <section class="block" id="picks" aria-labelledby="picks-h">
+        <div class="block-head">
+          <h2 id="picks-h">精选片单<small>Editor's picks</small></h2>
+          <p>6 部近期讨论度最高的日韩电影，含类型标签与具体看点</p>
+        </div>
+        <div class="cards">
+
+          <article class="card">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/bird-po-myo/400/300" width="400" height="300" loading="lazy" alt="韩国悬疑电影破墓阴森风水场景剧照">
+              <span class="badge">悬疑犯罪</span>
+            </div>
+            <div class="body">
+              <h3><a href="#picks">破墓</a></h3>
+              <p class="desc">风水师与巫女联手迁葬，挖出一段被压在地下的殖民旧账。前半段民俗惊悚，后半段历史寓言，类型缝合得相当大胆。</p>
+              <div class="tags"><span class="tag">民俗惊悚</span><span class="tag">历史隐喻</span><span class="tag hot">导演剪辑版上线</span></div>
+              <div class="foot"><span class="score">8.4<span>/10</span></span><span>热度 9.6 万</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/bird-monster/400/300" width="400" height="300" loading="lazy" alt="日本电影怪物雨中母子对峙场景">
+              <span class="badge">家庭剧情</span>
+            </div>
+            <div class="body">
+              <h3><a href="#picks">怪物</a></h3>
+              <p class="desc">同一场校园冲突用三个视角重讲一遍，每次重述都推翻上一段判断。坂元裕二的结构加上坂本龙一的配乐，收尾极克制。</p>
+              <div class="tags"><span class="tag">多视角叙事</span><span class="tag">是枝裕和</span><span class="tag hot">加映场排期</span></div>
+              <div class="foot"><span class="score">8.7<span>/10</span></span><span>热度 8.2 万</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/bird-drive/400/300" width="400" height="300" loading="lazy" alt="日本电影驾驶我的车红色轿车公路剧照">
+              <span class="badge">文艺剧情</span>
+            </div>
+            <div class="body">
+              <h3><a href="#picks">驾驶我的车</a></h3>
+              <p class="desc">舞台剧导演与年轻司机在广岛往返途中逐渐打开心结。车内对话戏占了大半篇幅，却几乎没有冗余，适合安静看完。</p>
+              <div class="tags"><span class="tag">滨口龙介</span><span class="tag">村上春树改编</span><span class="tag">长镜头</span></div>
+              <div class="foot"><span class="score">8.9<span>/10</span></span><span>热度 7.4 万</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/bird-hunt/400/300" width="400" height="300" loading="lazy" alt="韩国谍战电影狩猎特工街头追逐剧照">
+              <span class="badge">谍战动作</span>
+            </div>
+            <div class="body">
+              <h3><a href="#picks">狩猎</a></h3>
+              <p class="desc">情报人员追查内鬼，双线反转密集到需要暂停理清时间线。动作场面硬朗，对南北关系的处理比同类题材更有分寸。</p>
+              <div class="tags"><span class="tag">双线反转</span><span class="tag">李政宰</span><span class="tag">70 年代背景</span></div>
+              <div class="foot"><span class="score">8.1<span>/10</span></span><span>热度 6.8 万</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/bird-train/400/300" width="400" height="300" loading="lazy" alt="韩国灾难电影釜山行列车车厢丧尸场景">
+              <span class="badge">丧尸灾难</span>
+            </div>
+            <div class="body">
+              <h3><a href="#picks">釜山行</a></h3>
+              <p class="desc">一列开往釜山的高铁成了封闭逃生场，真正好看的是车厢里的人性博弈而非咬人特效。灾难片入门几乎绕不开的一部。</p>
+              <div class="tags"><span class="tag">封闭空间</span><span class="tag">群像</span><span class="tag">灾难入门</span></div>
+              <div class="foot"><span class="score">8.5<span>/10</span></span><span>热度 11.2 万</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/bird-suzume/400/300" width="400" height="300" loading="lazy" alt="日本动画电影铃芽之旅门扉与废墟画面">
+              <span class="badge">动画剧场</span>
+            </div>
+            <div class="body">
+              <h3><a href="#picks">铃芽之旅</a></h3>
+              <p class="desc">少女关上一扇扇灾厄之门，一路从九州走到东北。新海诚把 3·11 之后的创伤记忆放进公路片结构，画面规格极高。</p>
+              <div class="tags"><span class="tag">新海诚</span><span class="tag">公路结构</span><span class="tag">灾后记忆</span></div>
+              <div class="foot"><span class="score">8.2<span>/10</span></span><span>热度 9.1 万</span></div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 3. 最新更新 -->
+      <section class="block" id="updates" aria-labelledby="up-h">
+        <div class="block-head">
+          <h2 id="up-h">最新更新与定档动态<small>Updates</small></h2>
+          <p>条目上线、场次排期与规则调整</p>
+        </div>
+        <ul class="feed">
+          <li><time>11-29</time><div class="ft"><b>破墓</b><span>导演剪辑版上线，新增约 14 分钟巫仪段落<span class="tag hot">已上线</span></span></div></li>
+          <li><time>11-28</time><div class="ft"><b>怪物</b><span>12 月加映场排期公布，含 3 场映后导演访谈</span></div></li>
+          <li><time>11-28</time><div class="ft"><b>驾驶我的车</b><span>4K 修复版片单页更新，补充车内长镜头分镜说明</span></div></li>
+          <li><time>11-27</time><div class="ft"><b>分手的决心</b><span>新增“山海意象”专题标签，关联条目增至 9 部</span></div></li>
+          <li><time>11-26</time><div class="ft"><b>小偷家族</b><span>家庭剧情频道排序规则调整，按讨论热度重新排列</span></div></li>
+          <li><time>11-26</time><div class="ft"><b>寄生虫</b><span>黑白版与彩色版对照条目上线，附场景差异清单</span></div></li>
+          <li><time>11-25</time><div class="ft"><b>咒怨</b><span>恐怖专题新增 4 部昭和年代日式恐怖片</span></div></li>
+          <li><time>11-24</time><div class="ft"><b>燃烧</b><span>评论区开放“村上原著对照”话题串，已收 240 条</span></div></li>
+          <li><time>11-24</time><div class="ft"><b>七号房的礼物</b><span>条目评分样本突破 3 万，口碑分层下调一档</span></div></li>
+          <li><time>11-23</time><div class="ft"><b>花束般的恋爱</b><span>新增“共同爱好与关系磨损”解析小节</span></div></li>
+        </ul>
+      </section>
+
+      <!-- 4. 分类入口 -->
+      <section class="block" id="categories" aria-labelledby="cat-h">
+        <div class="block-head">
+          <h2 id="cat-h">按类型与题材找片<small>Categories</small></h2>
+          <p>点击进入对应频道页签</p>
+        </div>
+        <div class="cat-grid">
+          <a class="cat" href="#picks"><b>悬疑犯罪</b><span>追凶、复仇与法庭</span></a>
+          <a class="cat" href="#picks"><b>纯爱治愈</b><span>恋爱、日常与疗愈</span></a>
+          <a class="cat" href="#picks"><b>家庭剧情</b><span>代际、亲情与生活流</span></a>
+          <a class="cat" href="#picks"><b>丧尸灾难</b><span>封闭空间与生存</span></a>
+          <a class="cat" href="#picks"><b>动画剧场</b><span>原创长篇与改编</span></a>
+          <a class="cat" href="#picks"><b>时代史诗</b><span>近代史与家族叙事</span></a>
+          <a class="cat" href="#deep"><b>导演专题</b><span>作者与镜头语言</span></a>
+          <a class="cat" href="#news"><b>产业资讯</b><span>票房、获奖与定档</span></a>
+        </div>
+      </section>
+
+      <!-- 5. 深度解析 -->
+      <section class="block deep" id="deep" aria-labelledby="deep-h">
+        <div class="block-head">
+          <h2 id="deep-h">深度解析：日韩类型片的两套语法<small>Deep dive</small></h2>
+        </div>
+        <div class="panel">
+          <p class="lead">同样是犯罪或家庭题材，韩国电影更常把冲突推向不可逆的爆发点，日本电影则倾向让冲突在沉默中缓慢发酵。理解这条差异，能帮你更快判断一部片子的观感预期。</p>
+
+          <h3>韩国：类型外壳包裹社会议题</h3>
+          <p>从《寄生虫》到《燃烧》，韩国创作者习惯用高度成熟的类型节奏承载阶层、贫富与代际议题。观众先被情节抓住，再被隐喻击中。这类片子的判断标准通常是：类型完成度是否扎实、转折是否服务主题、结尾是否给出有效追问。《寄生虫》的雨夜下坡戏、《燃烧》的黄昏独舞，都是把抽象议题落成具体视听记忆的范例。</p>
+
+          <h3>日本：在日常节奏里处理关系</h3>
+          <p>是枝裕和的《小偷家族》、滨口龙介的《驾驶我的车》，都在较长时段里铺陈人物关系，靠对话与停顿推进。它们的价值不在事件密度，而在人物是否立得住、留白是否有意味。看这类片时，前 20 分钟不要急着判断“有没有事发生”，先观察角色之间的相处方式。</p>
+
+          <div class="compare">
+            <div>
+              <h4>偏类型驱动</h4>
+              <p>《破墓》《狩猎》《釜山行》：节奏紧、信息密、结尾收束明确。适合一次看完，适合讨论剧情逻辑与结构。</p>
+            </div>
+            <div>
+              <h4>偏作者驱动</h4>
+              <p>《怪物》《驾驶我的车》《小偷家族》：节奏舒缓、情绪内敛、结尾留白。适合分次观看，适合重看与写长评。</p>
+            </div>
+          </div>
+
+          <h3>第三个维度：题材的时间坐标</h3>
+          <p>日韩电影对历史的态度也值得留意。韩国近年的《狩猎》把 70 年代情报机构搬上台面，《破墓》借迁葬追问殖民记忆；日本则常用灾后创伤做情感底色，如《铃芽之旅》以 3·11 为隐含前史。判断一部片子是否“有分量”，可以看它是否把个人命运与具体时代节点真正咬合，而不是只做背景装饰。</p>
+          <ul>
+            <li><b>看结构：</b>多视角是否互相推翻（《怪物》），还是只是重复叙述。</li>
+            <li><b>看表演：</b>韩国犯罪片强在爆发戏，日本家庭片强在微表情与沉默。</li>
+            <li><b>看结尾：</b>是否留下可讨论的开放问题，而非强行和解或强行悲情。</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 6. 体验指南 -->
+      <section class="block" id="guide" aria-labelledby="guide-h">
+        <div class="block-head">
+          <h2 id="guide-h">观影顺序与取舍指南<small>How to start</small></h2>
+          <p>第一次接触日韩电影，按这个路径投入时间更划算</p>
+        </div>
+        <ol class="steps">
+          <li><div><b>先定一个类型，不按国家挑片</b><span>想紧张就看韩国犯罪或灾难，想放松就看日本纯爱与日常。类型预期对了，观感差异会小很多。</span></div></li>
+          <li><div><b>从“高完成度的代表作”入手</b><span>《釜山行》《寄生虫》适合建立对韩国类型的信任感，《小偷家族》《花束般的恋爱》适合感受日本生活流的节奏。</span></div></li>
+          <li><div><b>用 20 分钟试片法判断</b><span>作者驱动型片子前 20 分钟若人物仍立不住，果断换片；类型驱动型片子 20 分钟内不给有效悬念，也建议放弃。</span></div></li>
+          <li><div><b>同类条目横向比较</b><span>看完《驾驶我的车》可对照《怪物》，比较两部片对“沟通失败”的不同处理，比单看一部收获更大。</span></div></li>
+          <li><div><b>最后再进入导演专题</b><span>喜欢某位导演后，再顺着他的早期作品看起，能更清楚他主题的演变，而不是被单片口碑带偏。</span></div></li>
+        </ol>
+      </section>
+
+      <!-- 7. FAQ -->
+      <section class="block" id="faq" aria-labelledby="faq-h">
+        <div class="block-head">
+          <h2 id="faq-h">常见问题<small>FAQ</small></h2>
+        </div>
+        <details class="faq" open>
+          <summary>日韩电影一般多久更新一次新片条目？</summary>
+          <div class="ans">院线片通常在上映或定档后 1—3 天内建立条目，流媒体片以平台上线日为准。鸟大大日韩电影的更新频率大致是每周 10—15 条，重点片会额外补充分镜说明与场次信息，公告条会提示当周新增数量。</div>
+        </details>
+        <details class="faq">
+          <summary>韩国犯罪片和日本悬疑片有什么区别？</summary>
+          <div class="ans">韩国犯罪片更强调情绪强度与制度冲突，复仇、追凶、法庭辩护常带明确立场；日本悬疑片更偏向心理与人际关系，真相揭示往往伴随对日常秩序的重新理解。前者看爆发，后者看拆解。</div>
+        </details>
+        <details class="faq">
+          <summary>第一次接触，从哪部开始看比较好？</summary>
+          <div class="ans">想快速进入状态，可选《釜山行》或《寄生虫》，节奏明快、信息清晰；想体验日本电影的气质，可选《花束般的恋爱》或《小偷家族》，从生活细节入手更容易接受慢节奏。</div>
+        </details>
+        <details class="faq">
+          <summary>《怪物》和《驾驶我的车》适合一起看吗？</summary>
+          <div class="ans">适合，但建议分开看。两部都由滨口龙介或相关班底参与创作，主题都涉及沟通失败与误解，连看容易让判断被前一部带偏。间隔一两天，再比较两者对“真相”的不同处理方式。</div>
+        </details>
+        <details class="faq">
+          <summary>日韩电影的评分和口碑标准通常看什么？</summary>
+          <div class="ans">一般看三个维度：类型完成度、主题表达是否成立、表演与视听是否稳定。作者驱动型条目还要看留白与结构设计。鸟大大日韩电影的口碑分层把条目分为“公认佳作 / 值得一看 / 有争议 / 慎入”四档，供快速判断。</div>
+        </details>
+        <details class="faq">
+          <summary>丧尸灾难题材除了《釜山行》还有哪些值得看？</summary>
+          <div class="ans">《釜山行》续作《半岛》偏动作废土风格，观感差距较大；日本方面可看《请叫我英雄》，漫画感强、黑色幽默浓。若想看更严肃的灾难叙事，韩国《隧道》虽然不涉及丧尸，但对封闭困境的处理更扎实。</div>
+        </details>
+      </section>
+
+      <!-- 8. 用户评论 -->
+      <section class="block" id="comments" aria-labelledby="cmt-h">
+        <div class="block-head">
+          <h2 id="cmt-h">影迷短评<small>Comments</small></h2>
+          <p>来自片单条目下的真实讨论</p>
+        </div>
+        <div class="comments">
+          <div class="cmt"><div class="who"><span class="av" style="background:#2d4b73">林</span><b>林间放映员</b><em>11-29</em></div><p>《破墓》导演剪辑版那段巫仪确实补全了人物动机，正片里有些突兀的转向现在合理多了。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#e05b3a">阿</span><b>阿布看海</b><em>11-29</em></div><p>《怪物》三个视角我一开始以为只是炫技，看到第三段才明白前面全是误读，坂元的本子太狠。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#3f6a9b">K</span><b>Kiko在东京</b><em>11-28</em></div><p>《驾驶我的车》我分了三次才看完，但车内对话戏真的没有一句废笔，建议别倍速。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#6a8fb8">老</span><b>老周不熬夜</b><em>11-28</em></div><p>《狩猎》反转多到我暂停两次画时间线，动作戏倒是很干脆，属于越看越上头的类型。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#9a6b2f">南</span><b>南瓜拿铁</b><em>11-27</em></div><p>《釜山行》重温还是好看，但续作《半岛》确实差了一截，世界观铺太大反而丢了车厢戏的张力。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#2d4b73">小</span><b>小满的周末</b><em>11-27</em></div><p>《铃芽之旅》画面是真好，不过我对感情线有点无感，公路段落反而更打动我。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#e05b3a">沉</span><b>沉默的胶片</b><em>11-26</em></div><p>《小偷家族》看第二遍才注意到很多家庭互动其实早有裂痕，是枝裕和太会藏细节。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#3f6a9b">M</span><b>Miya看电影</b><em>11-26</em></div><p>《花束般的恋爱》后半段有点刻意，但前半段的共同爱好描写真的戳中，属于优点缺点都明显的片。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#6a8fb8">傅</span><b>傅小刀</b><em>11-25</em></div><p>《寄生虫》黑白版和彩色版对照看很有意思，雨夜那场戏质感完全不同，建议两个版本都刷。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#9a6b2f">海</span><b>海边旧书店</b><em>11-25</em></div><p>《分手的决心》山海意象这个标签加得好，之前只觉得画面美，现在能说出美在哪了。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#2d4b73">一</span><b>一只猫的放映厅</b><em>11-24</em></div><p>《燃烧》的评论串我翻了半小时，大家对结尾的理解真的差很多，这种片子就该多讨论。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#e05b3a">冬</span><b>冬日列车</b><em>11-24</em></div><p>《七号房的礼物》我哭得不行，但回头想有些情节煽得有点用力，属于情绪型佳作吧。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#3f6a9b">T</span><b>Tomo的片单</b><em>11-23</em></div><p>日式恐怖专题这次补的四部老片很值，咒怨系列还是要在安静环境里看才有感觉。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#6a8fb8">青</span><b>青柠气泡水</b><em>11-23</em></div><p>希望多上点日本家庭剧场的冷门片，是枝裕和之外还有不少导演值得看。</p></div>
+        </div>
+      </section>
+
+      <!-- 9. 相关资讯 -->
+      <section class="block" id="news" aria-labelledby="news-h">
+        <div class="block-head">
+          <h2 id="news-h">相关资讯<small>News</small></h2>
+        </div>
+        <div class="news">
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/bird-news01/600/400" width="600" height="400" loading="lazy" alt="韩国电影破墓导演剪辑版发布活动照片">
+            <div class="txt">
+              <h3><a href="#news">《破墓》导演剪辑版上线，巫仪段落补全人物前史</a></h3>
+              <p>新增内容主要集中在中段迁葬流程，解释了主角态度转变的动因，也让后半段的历史隐喻更顺畅。</p>
+              <time>2026-11-29</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/bird-news02/600/400" width="600" height="400" loading="lazy" alt="日本电影怪物加映场影院排期表照片">
+            <div class="txt">
+              <h3><a href="#news">《怪物》12 月加映场排期公布，含三场映后访谈</a></h3>
+              <p>排期集中在周末下午，映后环节邀请影评人讨论多视角叙事的可信度问题。</p>
+              <time>2026-11-28</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/bird-news03/600/400" width="600" height="400" loading="lazy" alt="日本家庭电影主题论坛现场照片">
+            <div class="txt">
+              <h3><a href="#news">家庭剧情频道排序规则调整，讨论热度权重提高</a></h3>
+              <p>新规则下，《小偷家族》《花束般的恋爱》等片的位置会随评论活跃度浮动，不再固定按上线时间排列。</p>
+              <time>2026-11-26</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/bird-news04/600/400" width="600" height="400" loading="lazy" alt="韩国电影寄生虫黑白版海报对比图">
+            <div class="txt">
+              <h3><a href="#news">《寄生虫》黑白版对照条目上线，附场景差异清单</a></h3>
+              <p>清单逐场标注了光影与色彩的差异，雨夜下坡段落的对照说明最受关注。</p>
+              <time>2026-11-26</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/bird-news05/600/400" width="600" height="400" loading="lazy" alt="日本恐怖电影咒怨经典场景剧照">
+            <div class="txt">
+              <h3><a href="#news">恐怖专题扩充昭和年代日式恐怖片四部</a></h3>
+              <p>新增条目侧重录像带时代的声效与空间处理，和现代恐怖片的惊吓逻辑区别明显。</p>
+              <time>2026-11-25</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/bird-news06/600/400" width="600" height="400" loading="lazy" alt="韩国悬疑电影燃烧黄昏场景剧照">
+            <div class="txt">
+              <h3><a href="#news">《燃烧》评论区开放“村上原著对照”话题串</a></h3>
+              <p>话题串已收集两百余条讨论，焦点集中在影片对短篇小说结尾的改写是否成立。</p>
+              <time>2026-11-24</time>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10. 相关推荐 -->
+      <section class="block" id="reco" aria-labelledby="reco-h">
+        <div class="block-head">
+          <h2 id="reco-h">相关推荐方向<small>More directions</small></h2>
+          <p>与热门片单互补的延伸入口</p>
+        </div>
+        <ul class="reco">
+          <li><a href="#deep">是枝裕和家庭叙事脉络</a></li>
+          <li><a href="#deep">滨口龙介对话戏解析</a></li>
+          <li><a href="#picks">韩国复仇题材片单</a></li>
+          <li><a href="#picks">日式恐怖录像带时代</a></li>
+          <li><a href="#guide">日韩电影入门顺序</a></li>
+          <li><a href="#ladder">口碑分层判断方法</a></li>
+          <li><a href="#news">近期获奖与档期动态</a></li>
+        </ul>
+      </section>
+
+      <!-- 11. 补充：口碑分层 -->
+      <section class="block" id="ladder" aria-labelledby="lad-h">
+        <div class="block-head">
+          <h2 id="lad-h">条目口碑分层<small>Credibility tiers</small></h2>
+          <p>按讨论共识把日韩电影条目分为四档，便于快速取舍</p>
+        </div>
+        <div class="ladder">
+          <div class="row">
+            <span class="lvl">T1 公认佳作</span>
+            <div><b>《寄生虫》《小偷家族》《驾驶我的车》</b><span>类型完成度、主题深度与视听水准同时成立，跨观众群认可度高。</span></div>
+          </div>
+          <div class="row">
+            <span class="lvl">T2 值得一看</span>
+            <div><b>《破墓》《怪物》《花束般的恋爱》</b><span>单项突出、整体扎实，存在少量争议但不影响观看价值。</span></div>
+          </div>
+          <div class="row">
+            <span class="lvl">T3 有争议</span>
+            <div><b>《半岛》《铃芽之旅》</b><span>优点与短板都明显，观感高度依赖个人偏好，建议先看解析再决定。</span></div>
+          </div>
+          <div class="row">
+            <span class="lvl">T4 慎入</span>
+            <div><b>部分续作与改编片</b><span>口碑分化大或完成度不足，建议参考具体短评后再投入时间。</span></div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ===== 右辅助栏 ===== -->
+    <aside class="side" aria-label="辅助信息">
+      <div class="side-card">
+        <h3>站内查找</h3>
+        <div class="searchbox">
+          <input type="search" id="siteSearch" placeholder="输入片名或类型" aria-label="输入片名或类型查找站内条目">
+          <button type="button" id="searchBtn">查找</button>
+        </div>
+        <div class="search-hint" id="searchHint">可查找：破墓、怪物、丧尸、家庭</div>
+      </div>
+
+      <div class="side-card">
+        <h3>本周热议榜</h3>
+        <ol class="rank">
+          <li><a href="#picks">破墓<span class="meta">导演剪辑版上线</span></a></li>
+          <li><a href="#picks">怪物<span class="meta">加映场排期公布</span></a></li>
+          <li><a href="#picks">驾驶我的车<span class="meta">4K 修复讨论</span></a></li>
+          <li><a href="#picks">寄生虫<span class="meta">黑白版对照</span></a></li>
+          <li><a href="#picks">燃烧<span class="meta">原著对照话题串</span></a></li>
+          <li><a href="#picks">釜山行<span class="meta">重温讨论回潮</span></a></li>
+        </ol>
+      </div>
+
+      <div class="side-card">
+        <h3>近期定档</h3>
+        <ul class="rank" style="counter-reset:none">
+          <li style="counter-increment:none;padding-left:0"><span style="flex:1"><a href="#updates">《怪物》加映场 · 12 月 6 日</a></span></li>
+          <li style="counter-increment:none;padding-left:0"><span style="flex:1"><a href="#updates">日韩新片展 · 12 月 13 日</a></span></li>
+          <li style="counter-increment:none;padding-left:0"><span style="flex:1"><a href="#updates">《驾驶我的车》修复场 · 12 月 20 日</a></span></li>
+        </ul>
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<!-- ============ 页尾 ============ -->
+<footer class="site">
+  <div class="foot-inner">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <span class="brand-txt">
+          <strong style="font-size:18px;color:#fff;display:block">鸟大大日韩电影</strong>
+          <span style="font-size:11px;letter-spacing:.16em;color:#93a4bd">NIAO DADA CINEMA</span>
+        </span>
+        <p>以片单、解析与观看顺序为核心，整理日韩电影的条目信息与社区讨论，帮助影迷更准确地挑选与理解作品。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容频道</h4>
+        <a href="#picks">精选片单</a>
+        <a href="#categories">分类入口</a>
+        <a href="#deep">深度解析</a>
+        <a href="#guide">观影指南</a>
+      </div>
+      <div class="foot-col">
+        <h4>社区</h4>
+        <a href="#comments">影迷短评</a>
+        <a href="#faq">常见问题</a>
+        <a href="#ladder">口碑分层</a>
+        <a href="#news">产业资讯</a>
+      </div>
+      <div class="foot-col">
+        <h4>关于</h4>
+        <a href="#overview">领域概览</a>
+        <a href="#reco">相关推荐</a>
+        <a href="#updates">更新动态</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>内容为编辑整理与示例条目，评分、热度为站内参考数据，不代表官方发行信息。图片来自 picsum.photos 占位。</span>
+      <span>© 2026 鸟大大日韩电影 · 非官方影迷内容站</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var input = document.getElementById('siteSearch');
+  var btn = document.getElementById('searchBtn');
+  var hint = document.getElementById('searchHint');
+  var blocks = document.querySelectorAll('main .block');
+  var defaultHint = hint.textContent;
+
+  function clearMarks(){
+    blocks.forEach(function(b){ b.style.display = ''; });
+  }
+
+  function runSearch(){
+    var q = (input.value || '').trim().toLowerCase();
+    if(!q){
+      clearMarks();
+      hint.textContent = defaultHint;
+      hint.classList.remove('hit');
+      return;
+    }
+    var hits = 0;
+    blocks.forEach(function(b){
+      var text = (b.textContent || '').toLowerCase();
+      if(text.indexOf(q) > -1){
+        b.style.display = '';
+        hits++;
+      } else {
+        b.style.display = 'none';
+      }
+    });
+    if(hits > 0){
+      hint.textContent = '找到 ' + hits + ' 个含「' + input.value.trim() + '」的板块，已过滤其余内容';
+      hint.classList.add('hit');
+    } else {
+      hint.textContent = '未找到含「' + input.value.trim() + '」的条目，试试：破墓、怪物、丧尸、家庭';
+      hint.classList.remove('hit');
+    }
+  }
+
+  btn.addEventListener('click', runSearch);
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+  input.addEventListener('input', function(){
+    if(!input.value.trim()){ clearMarks(); hint.textContent = defaultHint; hint.classList.remove('hit'); }
+  });
+})();
+</script>
+</body>
+                </html>
